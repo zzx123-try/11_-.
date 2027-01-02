@@ -1,0 +1,384 @@
+{
+  "herbs": [
+    {
+      "herbId": 1,
+      "name": "当归",
+      "part": "根"
+    },
+    {
+      "herbId": 2,
+      "name": "菊花",
+      "part": "花"
+    },
+    {
+      "herbId": 3,
+      "name": "人参",
+      "part": "根"
+    },
+    {
+      "herbId": 4,
+      "name": "丹参",
+      "part": "根及根茎"
+    },
+    {
+      "herbId": 5,
+      "name": "金银花",
+      "part": "花"
+    },
+    {
+      "herbId": 6,
+      "name": "枸杞子",
+      "part": "果实"
+    },
+    {
+      "herbId": 7,
+      "name": "薄荷",
+      "part": "地上部分"
+    },
+    {
+      "herbId": 8,
+      "name": "辛夷",
+      "part": "花蕾"
+    },
+    {
+      "herbId": 9,
+      "name": "黄芪",
+      "part": "根"
+    },
+    {
+      "herbId": 10,
+      "name": "白芍",
+      "part": "根"
+    },
+    {
+      "herbId": 11,
+      "name": "生姜",
+      "part": "根茎"
+    }
+  ],
+  "places": [
+    "101 室 A 柜 1 层",
+    "101 室 B 柜 2 层",
+    "101 室 B 柜 3 层",
+    "102 室 A 柜 1 层",
+    "102 室 A 柜 2 层",
+    "102 室 C 柜 1 层"
+  ],
+  "records": [
+    {
+      "code": "TCM-001",
+      "origin": "甘肃岷县",
+      "place": "101 室 A 柜 1 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "主根呈圆柱形，末端分出多条支根。",
+      "date": "2026-09-11",
+      "photos": [
+        {
+          "plate": 0,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        },
+        {
+          "reference": "angelica",
+          "credit": "当归片授权参考图（非 TCM-001 实物），François Nguyen · CC BY 2.0；详见素材清单"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1795141800000
+        },
+        {
+          "action": "归档",
+          "time": 1795145400000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 1
+    },
+    {
+      "code": "TCM-003",
+      "origin": "安徽亳州",
+      "place": "101 室 B 柜 2 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "花瓣金黄，密集排列。",
+      "date": "2026-09-12",
+      "photos": [
+        {
+          "plate": 1,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1795055400000
+        },
+        {
+          "action": "归档",
+          "time": 1795059000000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 2
+    },
+    {
+      "code": "TCM-004",
+      "origin": "吉林抚松",
+      "place": "101 室 B 柜 3 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "主根较粗，分枝明显。",
+      "date": "2026-09-13",
+      "photos": [
+        {
+          "plate": 2,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794969000000
+        }
+      ],
+      "status": "DRAFT",
+      "version": 1,
+      "herbId": 3
+    },
+    {
+      "code": "TCM-005",
+      "origin": "山东临沂",
+      "place": "102 室 A 柜 1 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "根呈长圆柱形，表面红棕色。",
+      "date": "2026-09-14",
+      "photos": [
+        {
+          "plate": 3,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794882600000
+        },
+        {
+          "action": "归档",
+          "time": 1794886200000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 4
+    },
+    {
+      "code": "TCM-006",
+      "origin": "河南封丘",
+      "place": "102 室 A 柜 2 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "花蕾细长，色泽黄白。",
+      "date": "2026-09-15",
+      "photos": [
+        {
+          "plate": 4,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794796200000
+        },
+        {
+          "action": "归档",
+          "time": 1794799800000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 5
+    },
+    {
+      "code": "TCM-007",
+      "origin": "宁夏中宁",
+      "place": "102 室 C 柜 1 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "红色果实，呈椭圆形。",
+      "date": "2026-09-16",
+      "photos": [
+        {
+          "plate": 5,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794709800000
+        },
+        {
+          "action": "归档",
+          "time": 1794713400000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 6
+    },
+    {
+      "code": "TCM-008",
+      "origin": "江苏南通",
+      "place": "101 室 A 柜 1 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "叶片对生，叶缘具锯齿。",
+      "date": "2026-09-17",
+      "photos": [
+        {
+          "plate": 6,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794623400000
+        },
+        {
+          "action": "归档",
+          "time": 1794627000000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 7
+    },
+    {
+      "code": "TCM-009",
+      "origin": "河南南召",
+      "place": "101 室 B 柜 2 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "花蕾呈长卵形，外被绒毛。",
+      "date": "2026-09-18",
+      "photos": [
+        {
+          "plate": 7,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794537000000
+        },
+        {
+          "action": "归档",
+          "time": 1794540600000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 8
+    },
+    {
+      "code": "TCM-010",
+      "origin": "山西浑源",
+      "place": "101 室 B 柜 3 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "根条细长，断面浅黄。",
+      "date": "2026-09-19",
+      "photos": [
+        {
+          "plate": 8,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794450600000
+        },
+        {
+          "action": "归档",
+          "time": 1794454200000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 9
+    },
+    {
+      "code": "TCM-011",
+      "origin": "浙江磐安",
+      "place": "102 室 A 柜 1 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "根条匀整，表面浅色。",
+      "date": "2026-09-20",
+      "photos": [
+        {
+          "plate": 9,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794364200000
+        },
+        {
+          "action": "归档",
+          "time": 1794367800000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 10
+    },
+    {
+      "code": "TCM-012",
+      "origin": "山东莱芜",
+      "place": "102 室 A 柜 2 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "根茎分枝，切面淡黄色。",
+      "date": "2026-09-21",
+      "photos": [
+        {
+          "plate": 10,
+          "credit": "AI 生成的植物示意图，非实物照片"
+        }
+      ],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794277800000
+        },
+        {
+          "action": "归档",
+          "time": 1794281400000
+        }
+      ],
+      "status": "ARCHIVED",
+      "version": 1,
+      "herbId": 11
+    },
+    {
+      "code": "TCM-002",
+      "origin": "云南丽江",
+      "place": "101 室 B 柜 2 层",
+      "source": "教学标本室模拟入藏",
+      "traits": "主根呈圆柱形，末端分出多条支根。",
+      "date": "2026-09-22",
+      "photos": [],
+      "events": [
+        {
+          "action": "创建",
+          "time": 1794191400000
+        }
+      ],
+      "status": "DRAFT",
+      "version": 1,
+      "herbId": 1
+    }
+  ]
+}

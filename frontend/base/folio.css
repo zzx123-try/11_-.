@@ -1,0 +1,100 @@
+@font-face{font-family:Folio;src:url("assets/folio/song.woff");font-display:swap}
+body[data-variant=folio][data-mode=public]{--paper:#f6f1e4;--ink:#29281e;--line:#544e322f;--wine:#953828;--font:Folio,var(--gallery);background:radial-gradient(ellipse at 50% 33%,#fdf9f0,transparent 70%),var(--paper);color:var(--ink)}
+body[data-variant=folio][data-mode=public] header{background:var(--paper)}
+body[data-variant=folio][data-mode=public] #main.wrap{width:min(90%,1500px);margin:auto}
+.leaf-tools,.leaf-info,.leaf-links,.leaf-tabs,.leaf-pager,.leaf-index button,.leaf-tools label{display:flex;align-items:center}
+.leaf-tools{border-bottom:1px solid var(--line);padding:20px 0;gap:22px}
+.leaf-tools h1{font:normal 26px var(--font);letter-spacing:.11em;margin:0}
+.leaf-tools #count{color:#716955;font:13px sans-serif;margin-right:auto}
+.leaf-tools label{gap:9px}
+.leaf-tools input,.leaf-tools select{background:none;padding:0;border:0;border-radius:0;min-height:40px;width:210px;font:14px sans-serif}
+.leaf-tools select{width:auto;min-width:116px;border-left:1px solid var(--line);padding-left:18px}
+.leaf-grid{display:grid;grid-template-columns:minmax(158px,17%) 1fr;gap:3vw;margin-top:32px}
+.leaf-index{padding:0 2.5vw 0 0;border-right:1px solid var(--line)}
+.leaf-index button{position:relative;width:100%;gap:12px;border-bottom:1px solid var(--line);height:clamp(55px,7.8vh,92px);font:20px var(--font);text-align:left}
+.leaf-index button small{font:italic 14px Georgia;color:#8c816a}
+.leaf-index button span{margin-left:auto;color:#756e5e;font:13px sans-serif}
+.leaf-index button:is([aria-pressed=true],:hover),.leaf-tabs button[aria-pressed=true]{color:var(--wine);border-color:currentColor}
+.leaf-read{display:grid;grid-template-columns:1.6fr 1fr;align-items:center;gap:3vw;min-width:0}
+.leaf-picture{position:relative;min-width:0;height:clamp(505px,calc(100svh - 260px),850px)}
+.leaf-heading{position:absolute;top:4%;left:0;display:grid;justify-items:center;gap:22px;pointer-events:none}
+.leaf-heading small,.leaf-heading h2,.leaf-heading b{writing-mode:vertical-rl;font-family:var(--font);font-weight:400}
+.leaf-heading h2{margin:0;font-size:clamp(48px,5.2vw,94px);letter-spacing:.1em;line-height:1}
+.leaf-heading small{font-size:15px;letter-spacing:.2em;color:var(--wine)}
+.leaf-heading b{padding:6px 3px;letter-spacing:.1em;border:1px solid;outline:1px solid;outline-offset:2px;color:var(--wine);font-size:13px}
+.leaf-enlarge{width:87%;height:100%;margin-left:13%;cursor:zoom-in}
+.leaf-enlarge img{display:block;width:100%;height:94%;object-fit:contain}
+.leaf-enlarge.botanical img{mix-blend-mode:multiply;mask-image:linear-gradient(transparent,#000 9% 91%,transparent),linear-gradient(90deg,transparent,#000 10% 90%,transparent);mask-composite:intersect}
+.leaf-enlarge span{position:absolute;bottom:5px;left:0;font-size:13px;color:#605842}
+.leaf-notes{min-width:0;padding-right:1.5vw}
+.leaf-notes code{letter-spacing:.16em;color:var(--wine);font:14px monospace}
+.leaf-notes em{display:block;margin:15px 0 25px;font:italic clamp(22px,2vw,34px)/1.25 Georgia,serif}
+.leaf-notes p{font:clamp(16px,1.25vw,20px)/2 var(--font);text-align:justify;margin-bottom:24px}
+.leaf-info{border-block:1px solid var(--line);padding:18px 0;flex-wrap:wrap;gap:14px 22px;color:#504a39;font-size:14px;overflow-wrap:anywhere}
+.leaf-tabs,.leaf-links{gap:4px 18px;flex-wrap:wrap;margin-top:15px}
+.leaf-tabs button,.leaf-links button,.leaf-credit,.to-leaf,.take-out{min-height:42px;font-size:14px;border-bottom:1px solid transparent}
+.leaf-credit{color:#726855;text-align:left;font-size:12px}
+.leaf-links button,.to-leaf{color:#973327;font:17px var(--gallery)}
+.leaf-links button:hover,.to-leaf:hover,.leaf-credit:hover{border-color:currentColor}
+.leaf-pager{margin-top:32px;gap:12px;font:16px Georgia;border-top:1px solid var(--line);padding-top:12px;justify-content:flex-end}
+.leaf-pager button{width:44px;height:44px;display:grid;place-items:center}
+.leaf-pager button:disabled{opacity:.27}
+.compare-name{flex-wrap:wrap}
+.compare-name .take-out{margin-left:auto;color:#943c28;font-size:13px;min-width:38px}
+.diff-filter{display:flex;gap:8px;align-items:center;justify-content:flex-end;font-size:14px;margin-block:12px;min-height:40px}
+.diff-filter input{width:18px;height:18px;accent-color:#254735}
+.compare-field[hidden]{display:none!important}
+body header .bar #toplinks{gap:clamp(14px,2vw,40px)}
+@media(min-width:901px) and (max-width:1120px){body header .bar #toplinks{gap:10px}body header .bar.wrap{width:96%}body header .bar #toplinks button{font-size:14px;padding-inline:1px}}
+@media(max-width:1024px){
+.leaf-grid{display:block;margin-top:0}
+.leaf-index{display:flex;gap:22px;overflow-x:auto;padding:0;border:0;scrollbar-width:none;margin-bottom:14px}
+.leaf-index button{white-space:nowrap;flex:none;width:auto;height:50px;font-size:17px}
+.leaf-index button small,.leaf-index button span{display:none}
+.leaf-read{grid-template-columns:1.2fr 1fr}
+.leaf-notes{padding:0}
+}
+@media(max-width:760px){
+body:not(.front) header .bar #toplinks{grid-template-columns:repeat(6,minmax(0,1fr));gap:0}
+.leaf-tools{padding:8px 0;gap:8px;justify-content:space-between}
+.leaf-tools h1,.leaf-tools #count{position:absolute;clip-path:inset(50%);width:1px;overflow:hidden}
+.leaf-tools label{min-width:0;flex:1}
+.leaf-tools input{width:100%;min-width:0}
+.leaf-tools select{min-width:95px;padding-left:10px}
+.leaf-read{display:block}
+.leaf-picture{height:clamp(295px,45svh,470px)}
+.leaf-notes{position:relative;padding:20px 0 8px}
+.leaf-heading h2{font-size:46px}
+.leaf-heading{gap:16px}
+.leaf-pager{position:absolute;right:-10px;top:5px;border:0;margin:0;padding:0;gap:2px;font-size:15px}
+.leaf-notes em{margin:12px 0}
+.leaf-notes p{font-size:16px;line-height:1.85;margin:9px 0 14px}
+.leaf-info{padding-block:12px}
+.leaf-tabs,.leaf-links{margin-top:6px}
+.leaf-credit{min-height:34px}
+.leaf-enlarge{margin-left:16%;width:84%}
+.leaf-enlarge span{font-size:12px}
+.compare-specimen .compare-name{gap:0 5px}
+.compare-specimen .compare-name .take-out{margin-left:0;min-height:35px}
+}
+@media(prefers-reduced-motion:no-preference){.leaf-picture img,.leaf-notes em{animation:gallery-in .32s ease-out}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+dialog#modal:not([open]){display:none!important}
+@media(max-width:760px){
+.leaf-notes{display:flex;flex-direction:column}
+.leaf-notes .leaf-links{order:1}
+.leaf-notes .leaf-tabs{order:2;border-top:1px solid var(--line);margin-top:4px}
+.leaf-notes .leaf-credit{order:3;align-self:flex-start}
+.leaf-tools input,.leaf-tools select{font-size:16px}
+.leaf-tools input::placeholder{font-size:14px}
+.leaf-picture{height:clamp(245px,36svh,410px)}
+.leaf-notes p{line-height:1.7;margin:1px 0 12px}
+.leaf-links{justify-content:space-between;gap:6px}
+.leaf-links button{font-size:16px}
+.leaf-info{padding:8px 0}
+.leaf-notes em{margin:10px 0 7px}
+.leaf-heading h2{font-size:clamp(37px,5.5svh,46px)}
+.leaf-heading{gap:12px}
+.leaf-heading small{font-size:14px}
+.leaf-enlarge span{left:-4px;bottom:-2px}
+}
